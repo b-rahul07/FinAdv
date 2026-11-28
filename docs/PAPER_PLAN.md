@@ -239,7 +239,10 @@ prompt were no substitute for enforcing them from 3B to 14B. The records are in 
 
 ## 11. Third review (17 Nov 2026): structure, terms and three new measurements
 
-**New title.** "FinAdvisor: Keeping LLM Financial Advice Suitable for Indian Households Through Deterministic Gating
+**Title (28 Nov 2026, current).** "FinAdvisor: Suitable Financial Advice for Indian Households Using LLMs and SEBI
+Guidelines", used by the paper, the final report and the Phase-I report.
+
+**Earlier title (17 Nov 2026).** "FinAdvisor: Keeping LLM Financial Advice Suitable for Indian Households Through Deterministic Gating
 and Metamorphic Auditing".
 
 **New measurements.** None of them changes a reported run; each has its own config and output.
